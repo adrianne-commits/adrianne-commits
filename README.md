@@ -8,33 +8,33 @@ I’m open to leadership, project management, and solutions consulting roles in 
 
 [View my full résumé on LinkedIn](https://www.linkedin.com/in/adriannebaugh/)
 
-### What I work on
+### What I Work On
 
-| AI adoption | Data architecture | Solutions consulting |
+| AI Adoption | Data Architecture | Solutions Consulting |
 | --- | --- | --- |
 | I design prototypes and workshops that let teams try a workflow and evaluate the results. | I help teams move data between platforms and define the quality rules it needs to meet. | I translate a business assessment into a recommended approach and delivery roadmap. |
 
-### Featured projects
+### Featured Projects
 
-**FirstBank · Enterprise data team and Data Center of Excellence**  
+**FirstBank · Enterprise Data Team and Data Center of Excellence**  
 I founded both groups and led nine data developers working across mainframe, Data Vault, and cloud analytics. I also helped shape the bank’s cloud and automation strategy.
 
-**HIKE2 · Data quality reporting**  
+**HIKE2 · Data Quality Reporting**  
 I led a data governance project and built a Power Automate form that gave people a consistent way to report data quality issues.
 
-**Alchemer · Postgres-to-Databricks migration**  
+**Alchemer · PostgreSQL to Databricks Migration**  
 At HIKE2, I led a cutover that moved 300 million rows, twice the original estimate. I switched progress reporting to rows loaded every two hours so the team could see how much data had actually moved.
 
-### AI change leadership
+### AI Change Leadership
 
 I participated in the **PMI Certified AI Change Leader (AICL)™** certification pilot, developed by PMI in partnership with Prosci. I earned the exam prep course’s Certificate of Completion and completed the pilot certification exam in November 2026.
 
-**Agent-ready governance templates**
+**Agent-Ready Governance Templates**
 
-I build reusable templates that help teams set up and manage data and AI governance. Using the same criteria across assessments makes it easier to quantify risk, compare initiatives, and see which decisions need attention first.
+I adapt governance templates from PMI and Prosci for each client. I draw on my data governance and delivery experience to choose risk criteria that reflect the client’s industry, operations, and priorities.
 
-I designed the templates for AI agents to work with directly. As new information comes in, an agent can revisit an assessment and flag what changed for review. That lets me use AI throughout the life of an initiative while keeping risk decisions with the people responsible for them.
+What I value most is being able to quantify risk at the start of an AI engagement and track how it changes. AI agents can use the customized templates to reassess risk as new information comes in and flag changes for review. Leaders can see where risk is rising, which areas need attention, and when a decision is theirs to make.
 
-### Teaching and community
+### Teaching and Community
 
 My AI adoption toolkit includes role-based prompts, a 90-minute workshop guide, and scorecards teams can use to track adoption. As volunteer website director for PMI Mile Hi, I helped launch the chapter’s redesigned website in December 2024.
