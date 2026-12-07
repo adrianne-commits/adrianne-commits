@@ -22,19 +22,13 @@ I founded both groups and led nine data developers working across mainframe, Dat
 **HIKE2 · Data Quality Reporting**  
 I led a data governance project and built a Power Automate form that gave people a consistent way to report data quality issues.
 
-**Alchemer · PostgreSQL to Databricks Migration**  
+**PostgreSQL to Databricks Migration**  
 At HIKE2, I led a cutover that moved 300 million rows, twice the original estimate. I switched progress reporting to rows loaded every two hours so the team could see how much data had actually moved.
 
 ### AI Change Leadership
 
 I participated in the **PMI Certified AI Change Leader (AICL)™** certification pilot, developed by PMI in partnership with Prosci. I earned the exam prep course’s Certificate of Completion and completed the pilot certification exam in November 2026.
 
-**Agent-Ready Governance Templates**
-
-I adapt governance templates from PMI and Prosci for each client. I draw on my data governance and delivery experience to choose risk criteria that reflect the client’s industry, operations, and priorities.
+**Agent-Ready Governance Templates from PMI and Prosci**
 
 What I value most is being able to quantify risk at the start of an AI engagement and track how it changes. AI agents can use the customized templates to reassess risk as new information comes in and flag changes for review. Leaders can see where risk is rising, which areas need attention, and when a decision is theirs to make.
-
-### Teaching and Community
-
-My AI adoption toolkit includes role-based prompts, a 90-minute workshop guide, and scorecards teams can use to track adoption. As volunteer website director for PMI Mile Hi, I helped launch the chapter’s redesigned website in December 2024.
