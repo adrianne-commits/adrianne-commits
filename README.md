@@ -8,6 +8,12 @@ I’m open to architecture, solutions consulting, and technical delivery roles i
 
 [View my full résumé on LinkedIn](https://www.linkedin.com/in/adriannebaugh/)
 
+### Data and AI governance
+
+I build reusable templates that help teams set up and manage data and AI governance. Using the same criteria across assessments makes it easier to quantify risk, compare initiatives, and see which decisions need attention first.
+
+I designed the templates for AI agents to work with directly. As new information comes in, an agent can revisit an assessment and flag what changed for review. That lets me use AI throughout the life of an initiative while keeping risk decisions with the people responsible for them.
+
 ### What I work on
 
 | AI adoption | Data architecture | Solutions consulting |
@@ -24,6 +30,10 @@ I built an interactive diagnostic that translates a business assessment into a r
 
 **MamaAI**  
 I prototyped shared phone agreements, privacy checkups, and consent controls to help families make technology decisions together.
+
+### AI change leadership
+
+I participated in the **PMI Certified AI Change Leader (AICL)™** certification pilot, developed by PMI in partnership with Prosci. I earned the exam prep course’s Certificate of Completion and completed the pilot certification exam in November 2026.
 
 ### Teaching and community
 
