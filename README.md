@@ -4,7 +4,7 @@
 
 I’m Adrianne. I help teams design data platforms, build AI prototypes, and test whether those prototypes solve the business problem that prompted them. I’ve led data and BI teams at FirstBank, managed enterprise solutions at NREL, and delivered Salesforce and Databricks engagements in consulting.
 
-I’m open to architecture, solutions consulting, and technical delivery roles in Denver or remote.
+I’m open to leadership, project management, and solutions consulting roles in Denver or remotely.
 
 [View my full résumé on LinkedIn](https://www.linkedin.com/in/adriannebaugh/)
 
