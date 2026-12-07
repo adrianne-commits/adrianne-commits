@@ -25,6 +25,8 @@ I led a data governance project and built a Power Automate form that gave people
 **PostgreSQL to Databricks Migration**  
 At HIKE2, I led a cutover that moved 300 million rows, twice the original estimate. I switched progress reporting to rows loaded every two hours so the team could see how much data had actually moved.
 
+[Read the case study: When the Migration Doubled, I Changed the Metric](./case-studies/postgresql-to-databricks.md)
+
 ### AI Change Leadership
 
 I participated in the **PMI Certified AI Change Leader (AICL)™** certification pilot, developed by PMI in partnership with Prosci. I earned the exam prep course’s Certificate of Completion and completed the pilot certification exam in November 2026.
