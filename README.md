@@ -6,21 +6,18 @@ I’m Adrianne. I help teams design data platforms, build AI prototypes, and tes
 
 I’m open to architecture, solutions consulting, and technical delivery roles in Denver or remote.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/adriannebaugh/) &nbsp; · &nbsp; [YouTube @AdrianneBuild](https://www.youtube.com/@AdrianneBuild)
+[View my full résumé on LinkedIn](https://www.linkedin.com/in/adriannebaugh/)
 
 ### What I work on
 
-| AI adoption | Data architecture | Quality engineering |
+| AI adoption | Data architecture | Solutions consulting |
 | --- | --- | --- |
-| I design prototypes and workshops that let teams try a workflow and evaluate the results. | I help teams move data between platforms and define the quality rules it needs to meet. | I connect business scenarios to end-to-end tests using Playwright, TestRail, and ReportPortal. |
+| I design prototypes and workshops that let teams try a workflow and evaluate the results. | I help teams move data between platforms and define the quality rules it needs to meet. | I translate a business assessment into a recommended approach and delivery roadmap. |
 
 ### Featured projects
 
-**Coding-agent pilot**  
-Could a coding agent detect defects we deliberately introduced? In a synthetic checkout pilot I directed, the agent found all three seeded defects. The run also passed seven checkout tests and five safety and failure-handling scenarios.
-
 **Virtual Pet Adoption Center**  
-I used a fictional adoption workflow to explore one transaction from three perspectives: what the user does in Salesforce, what an analyst can see in Databricks, and what an end-to-end test should verify.
+I used a fictional adoption workflow to explore how a transaction recorded in Salesforce can become useful data for an analyst in Databricks.
 
 **Acme Consulting**  
 I built an interactive diagnostic that translates a business assessment into a recommended consulting engagement and delivery roadmap.
