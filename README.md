@@ -8,12 +8,6 @@ I’m open to leadership, project management, and solutions consulting roles in 
 
 [View my full résumé on LinkedIn](https://www.linkedin.com/in/adriannebaugh/)
 
-### Data and AI governance
-
-I build reusable templates that help teams set up and manage data and AI governance. Using the same criteria across assessments makes it easier to quantify risk, compare initiatives, and see which decisions need attention first.
-
-I designed the templates for AI agents to work with directly. As new information comes in, an agent can revisit an assessment and flag what changed for review. That lets me use AI throughout the life of an initiative while keeping risk decisions with the people responsible for them.
-
 ### What I work on
 
 | AI adoption | Data architecture | Solutions consulting |
@@ -22,18 +16,24 @@ I designed the templates for AI agents to work with directly. As new information
 
 ### Featured projects
 
-**Virtual Pet Adoption Center**  
-I used a fictional adoption workflow to explore how a transaction recorded in Salesforce can become useful data for an analyst in Databricks.
+**FirstBank · Enterprise data team and Data Center of Excellence**  
+I founded both groups and led nine data developers working across mainframe, Data Vault, and cloud analytics. I also helped shape the bank’s cloud and automation strategy.
 
-**Acme Consulting**  
-I built an interactive diagnostic that translates a business assessment into a recommended consulting engagement and delivery roadmap.
+**HIKE2 · Data quality reporting**  
+I led a data governance project and built a Power Automate form that gave people a consistent way to report data quality issues.
 
-**MamaAI**  
-I prototyped shared phone agreements, privacy checkups, and consent controls to help families make technology decisions together.
+**Alchemer · Postgres-to-Databricks migration**  
+At HIKE2, I led a cutover that moved 300 million rows, twice the original estimate. I switched progress reporting to rows loaded every two hours so the team could see how much data had actually moved.
 
 ### AI change leadership
 
 I participated in the **PMI Certified AI Change Leader (AICL)™** certification pilot, developed by PMI in partnership with Prosci. I earned the exam prep course’s Certificate of Completion and completed the pilot certification exam in November 2026.
+
+**Agent-ready governance templates**
+
+I build reusable templates that help teams set up and manage data and AI governance. Using the same criteria across assessments makes it easier to quantify risk, compare initiatives, and see which decisions need attention first.
+
+I designed the templates for AI agents to work with directly. As new information comes in, an agent can revisit an assessment and flag what changed for review. That lets me use AI throughout the life of an initiative while keeping risk decisions with the people responsible for them.
 
 ### Teaching and community
 
